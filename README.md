@@ -15,8 +15,8 @@
 Run **BeatAPI's Flux 4 / FLUX.4 pipeline** (`flux-3.1-image`) inside ComfyUI with **zero local GPU VRAM** and **zero third-party HTTP dependencies** (built on Python's stdlib `urllib.request`). Local ComfyUI `IMAGE` tensors are encoded to PNG and uploaded automatically via BeatAPI `POST /v1/files`.
 
 - **Model Page & Docs:** [beatapi.io/flux-3-1-image-api](https://beatapi.io/flux-3-1-image-api)
-- **66+ Verified Prompt Gallery (EN/ZH/JA):** [beatapi.io/flux-3-1-prompts](https://beatapi.io/flux-3-1-prompts)
-- **Official Launch & SDK 3.8.0 Guide:** [What Is FLUX 3.1 Image? Fast vs Quality Modes, Pricing & Prompts](https://beatapi.io/blog/what-is-flux-3-1-image)
+- **Verified Prompt Gallery:** [beatapi.io/flux-3-1-prompts](https://beatapi.io/flux-3-1-prompts)
+- **In-Depth Guide & Benchmarks:** [What Is FLUX 3.1 Image? Fast vs Quality Modes, Pricing & Prompts](https://beatapi.io/blog/what-is-flux-3-1-image)
 - **All BeatAPI Models:** [beatapi.io/models](https://beatapi.io/models)
 - **Get a BeatAPI API Key:** [beatapi.io/dashboard/apikeys](https://beatapi.io/dashboard/apikeys)
 
@@ -43,7 +43,7 @@ Category: **`BeatAPI/Flux 4`**
 | `prompt` | Required | `STRING` | Text-to-image or editing instruction (up to 5,000 chars). |
 | `model` | Required | `ENUM` | Selectable live models: `flux-3.1-image`. |
 | `resolution` | Required | `ENUM` | Native output size: `1K`, `2K`, `4K`. |
-| `aspect_ratio` | Required | `ENUM` | 11 aspect ratios including `1:1`, `16:9`, `9:16`, `21:9`, `auto`. |
+| `aspect_ratio` | Required | `ENUM` | 14 aspect ratios (`21:9`, `2:1`, `16:9`, `3:2`, `7:5`, `4:3`...). |
 | `output_format` | Required | `ENUM` | `jpeg` or `png`. |
 | `quality` | Required | `ENUM` | `quality` or `fast`. |
 | `reference_image_1` / `reference_image_2` | Optional | `IMAGE` | ComfyUI `IMAGE` tensors uploaded automatically to `POST /v1/files`. |
