@@ -1,0 +1,14 @@
+[project]
+name = "flux-4-comfyui"
+description = "Flux 4 watchlist integration running today on BeatAPI live FLUX 3.1 Image (Fast $0.015 / Quality $0.03, 1K–4K, up to 10 free reference images)."
+version = "1.1.0"
+license = { file = "LICENSE" }
+dependencies = ["Pillow>=10.0.0"]
+
+[project.urls]
+Repository = "https://github.com/BeatAPI/flux-4-comfyui"
+Homepage = "https://beatapi.io/flux-3-1-image-api"
+
+[tool.comfy]
+PublisherId = "beatapi"
+DisplayName = "BeatAPI Flux 4 Nodes"
